@@ -26,7 +26,7 @@
           url = "https://devimages-cdn.apple.com/design/resources/download/${name}.dmg";
           inherit hash;
         };
-      pro = dmg "SF-Pro" "sha256-sn/mYi8fqWpwfHPcpmZtQ5w1sxLVsdR+DimA5hjrSyg=";
+      pro = dmg "SF-Pro" "sha256-W5FliCV8KIw7PISpE96NUmipbppqCYofjZFgQodGBcY=";
       mono = dmg "SF-Mono" "sha256-bUoLeOOqzQb5E/ZCzq0cfbSvNO1IhW1xcaLgtV2aeUU=";
     in
       pkgs.runCommand "san-francisco" {nativeBuildInputs = [pkgs.p7zip pkgs.cpio];} ''
