@@ -115,6 +115,16 @@ PanelWindow {
         }
 
         StatusSlot {
+            visible: battery.available
+
+            Battery {
+                id: battery
+                anchors.centerIn: parent
+                size: 16
+            }
+        }
+
+        StatusSlot {
             Volume {
                 anchors.centerIn: parent
                 size: 16

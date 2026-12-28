@@ -172,6 +172,11 @@ PanelWindow {
                         size: 16
                     }
 
+                    Battery {
+                        anchors.verticalCenter: parent.verticalCenter
+                        size: 16
+                    }
+
                     Volume {
                         anchors.verticalCenter: parent.verticalCenter
                         size: 16
